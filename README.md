@@ -16,6 +16,9 @@ I build distributed systems and developer tools, with a focus on Java, event-dri
 
 ## Technical writing & community
 
+- **Confluent Developer Blog:** [Catching Schema Drift at Service Startup](https://developer.confluent.io/blog/schema-registry-startup-validation/) — October 2, 2026.
+- **Foojay (Friends of OpenJDK):** [Verifying Local AI-Generated Java Security Fixes with Regression Tests](https://foojay.io/today/verifying-java-security-fixes-with-local-ai/) — December 9, 2026.
+
 - Confluent Community Catalyst, Class of 2026–2027
 - Foojay technical author
 - Technical speaker on Kafka, Schema Registry and Java microservices in Athens and Thessaloniki
