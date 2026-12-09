@@ -4,6 +4,12 @@
 
 I build distributed systems and developer tools, with a focus on Java, event-driven architecture, cloud-native engineering and privacy-first AI.
 
+## Recognition & community
+
+- **[Confluent Community Catalyst](https://developer.confluent.io/catalysts/matthaios-stavrou/)** — Class of 2026–2027.
+- **[Quarkiverse](https://quarkus.io/extensions/io.quarkiverse.multitenancy/quarkus-multitenancy-core/)** — Original creator and maintainer of the Quarkus Multitenancy extension.
+- **[Foojay (Friends of OpenJDK)](https://foojay.io/today/verifying-java-security-fixes-with-local-ai/)** — Published technical author.
+
 ## Open-source projects
 
 | Project | Focus |
@@ -19,8 +25,6 @@ I build distributed systems and developer tools, with a focus on Java, event-dri
 - **Confluent Developer Blog:** [Catching Schema Drift at Service Startup](https://developer.confluent.io/blog/schema-registry-startup-validation/) — October 2, 2026.
 - **Foojay (Friends of OpenJDK):** [Verifying Local AI-Generated Java Security Fixes with Regression Tests](https://foojay.io/today/verifying-java-security-fixes-with-local-ai/) — December 9, 2026.
 
-- Confluent Community Catalyst, Class of 2026–2027
-- Foojay technical author
 - Technical speaker on Kafka, Schema Registry and Java microservices in Athens and Thessaloniki
 - [Building a Generic Multitenancy Extension for Quarkus: From Idea to Maven Central](https://medium.com/@mstauroy/building-a-generic-multitenancy-extension-for-quarkus-from-idea-to-maven-central-7c4045c404a3)
 - [Building a Kafka Event-Driven Spring Boot Application with Avro, Schema Registry and PostgreSQL](https://medium.com/@mstauroy/building-a-kafka-event-driven-spring-boot-application-with-avro-schema-registry-and-postgresql-45114526fb87)
